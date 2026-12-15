@@ -147,7 +147,7 @@ composer format    # apply Pint
 ## Contributing & security
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities per
-[SECURITY.md](SECURITY.md) (→ opensource@simtabi.com).
+[SECURITY.md](SECURITY.md) (→ security@simtabi.com).
 
 ## License
 
