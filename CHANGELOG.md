@@ -36,6 +36,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   could install without one. `tests/Unit/DeclaredRequirementsTest.php` scans `src/` and fails on
   any use the manifest does not declare.
 
+### Fixed
+
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
+
 ## [0.1.0] - 2026-07-11
 
 ### Fixed
