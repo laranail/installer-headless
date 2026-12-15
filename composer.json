@@ -53,7 +53,7 @@
         "laranail/console": "^0.1",
         "laranail/license-verifier": "^0.1",
         "laranail/package-tools": "^0.1.10",
-        "laravel/framework": "^13.0",
+        "laravel/framework": "^13.46",
         "laravel/prompts": "^0.3.18 || ^1.0"
     },
     "require-dev": {
